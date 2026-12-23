@@ -116,3 +116,4 @@ serviceAccountKey.json
 .turbo
 # Local Agent / MCP configs (may contain tokens)
 .agents/
+AGENTS.md
